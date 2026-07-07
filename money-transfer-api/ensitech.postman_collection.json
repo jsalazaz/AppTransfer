@@ -1,0 +1,92 @@
+{
+  "info": {
+    "_postman_id": "54724be6-1642-48ad-9aee-3b307344692d",
+    "name": "ensitech",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "5379779"
+  },
+  "item": [
+    {
+      "name": "PostTransferAccountA1A2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fromId\":\"A1\",\"toId\":\"A2\",\"amount\":170}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4567/transfer",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4567",
+          "path": [
+            "transfer"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetAccountA2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fromId\":\"A1\",\"toId\":\"A2\",\"amount\":170}"
+        },
+        "url": {
+          "raw": "http://localhost:4567/accounts/A2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4567",
+          "path": [
+            "accounts",
+            "A2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetAccountA1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"fromId\":\"A1\",\"toId\":\"A2\",\"amount\":170}"
+        },
+        "url": {
+          "raw": "http://localhost:4567/accounts/A1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4567",
+          "path": [
+            "accounts",
+            "A1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
